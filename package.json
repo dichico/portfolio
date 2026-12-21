@@ -12,10 +12,10 @@
     "deploy": "astro build && cf deploy dist"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.6",
-    "@fontsource-variable/archivo": "^5.3.0",
+    "@astrojs/sitemap": "^3.7.8",
+    "@fontsource-variable/archivo": "^5.3.1",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.4.13",
+    "astro": "^7.5.1",
     "tailwindcss": "^4.1.11"
   },
   "allowScripts": {
@@ -24,6 +24,6 @@
     "sharp@0.34.5": true
   },
   "devDependencies": {
-    "cf": "1.0.0-rc.2"
+    "cf": "1.1.0"
   }
 }
