@@ -13,9 +13,9 @@
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.8",
-    "@fontsource-variable/archivo": "^5.3.1",
+    "@fontsource-variable/archivo": "^6.0.0",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.5.2",
+    "astro": "^7.5.3",
     "tailwindcss": "^4.3.5"
   },
   "allowScripts": {
@@ -24,6 +24,6 @@
     "sharp@0.34.5": true
   },
   "devDependencies": {
-    "cf": "^1.2.0"
+    "cf": "^1.4.0"
   }
 }
